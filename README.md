@@ -4,7 +4,7 @@ Staff Engineer at Cypher Learning. Thirteen years in and I still think writing c
 
 ## Right now
 
-- Context engineering across AI coding agents — same rules, same conventions, synchronized across every harness I touch
+- Context engineering across AI coding agents: same rules, same conventions, synchronized across every harness I touch
 - Local AI inference on an NVIDIA DGX Spark behind a segmented network. On-prem, not someone else's cloud
 - Writing about what actually works at [jaruejohnson.com/blog](https://jaruejohnson.com/blog/)
 
