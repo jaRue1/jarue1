@@ -1,6 +1,6 @@
 # Hey
 
-Staff Engineer at Cypher Learning. Thirteen years in and I still think writing code is the most important thing I do.
+Staff Engineer at Cypher Learning. Thirteen years in and I still think building is the most important thing I do.
 
 ## Right now
 
