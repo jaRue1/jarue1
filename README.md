@@ -1,21 +1,17 @@
+# Hey
 
+Staff Engineer at Cypher Learning. Thirteen years in and I still think writing code is the most important thing I do.
 
-### Yo 👋
+## Right now
 
-<!--![Rue's GitHub stats](https://github-readme-stats.vercel.app/api?username=jarue1&show_icons=true&theme=radical&count_private=true) -->
+- Context engineering across AI coding agents — same rules, same conventions, synchronized across every harness I touch
+- Local AI inference on an NVIDIA DGX Spark behind a segmented network. On-prem, not someone else's cloud
+- Writing about what actually works at [jaruejohnson.com/blog](https://jaruejohnson.com/blog/)
 
-- ⚡ Fun fact: I like to play golf, travel, and work out 
+## Hot take
 
-- 🌱 I’m currently learning: Implementing SOLID Principles in the real world !
+Coding agents took the monotony out of typing. They didn't replace understanding. If you can write it yourself, you get it. If you can't, you're one outage away from finding out.
 
-- 📫 How to reach me: email: jaruejohnson@outlook.com
+## Stack
 
-<!-- **jaRue1/jarue1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
-
-<!-- Here are some ideas to get you started: -->
-
-<!-- - 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-
-- 😄 Pronouns: ... -->
+TypeScript · Ruby · Go · Python · Bash · Haskell · C# · Java · SQL
